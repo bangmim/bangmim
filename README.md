@@ -40,11 +40,6 @@
 </tr>
 </table>
 
-## 🧩 공개 저장소
-- **[design-system](https://github.com/bangmim/design-system)** — 여러 React Native 앱이 함께 쓰는 디자인 토큰·공통 컴포넌트 npm 패키지 (살뜰에 적용)
-- **[ai-dev-news](https://github.com/bangmim/ai-dev-news)** — 프론트엔드·React Native 개발자를 위한 AI 개발 소식 브리핑 · [사이트](https://bangmim.github.io/ai-dev-news/)
-- **[claude-harness](https://github.com/bangmim/claude-harness)** · **[codex-harness](https://github.com/bangmim/codex-harness)** — 새 프로젝트에 작업 규칙과 검사를 한 번에 설치하는 하네스
-
 ## 🤖 AI 와 함께 개발하는 방식
 - 저장소마다 작업 규칙 문서를 두고, 반복 절차는 스킬로 만들어 같은 순서로 실행합니다.
 - AI 가 만든 코드도 타입 검사·테스트를 통과해야 하고, 배포와 게시는 직접 확인한 뒤 결정합니다.
@@ -97,18 +92,6 @@
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright">
 <img src="https://img.shields.io/badge/Maestro-1F1F1F?style=flat-square" alt="Maestro">
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-</td>
-</tr>
-<tr>
-<td><strong>Development</strong></td>
-<td>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab">
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code">
-<img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode">
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
 </td>
 </tr>
 <tr>
