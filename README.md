@@ -15,27 +15,27 @@
 <table>
 <tr>
 <td width="56"><img src="assets/icons/pillting.png" width="44" height="44" alt="살뜰 아이콘"></td>
-<td><strong>살뜰</strong><br><sub>식물 물주기·청소·필터 교체처럼 반복하는 일을 주기와 알림으로 챙기는 생활 루틴 앱</sub></td>
+<td><strong>살뜰</strong><br>식물 물주기·청소·필터 교체처럼 반복하는 일을 주기와 알림으로 챙기는 생활 루틴 앱</td>
 <td><a href="https://play.google.com/store/apps/details?id=com.pillting"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play 에서 살뜰 보기"></a></td>
 </tr>
 <tr>
 <td width="56"><img src="assets/icons/linkting.png" width="44" height="44" alt="링크팅 아이콘"></td>
-<td><strong>링크팅</strong><br><sub>조각을 돌려 모든 칸을 하나의 길로 잇는, 매일 10문제 연결 퍼즐</sub></td>
+<td><strong>링크팅</strong><br>조각을 돌려 모든 칸을 하나의 길로 잇는, 매일 10문제 연결 퍼즐</td>
 <td><a href="https://play.google.com/store/apps/details?id=com.linkting"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play 에서 링크팅 보기"></a> <a href="https://linkting.netlify.app"><img src="https://img.shields.io/badge/Web-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="링크팅 웹"></a></td>
 </tr>
 <tr>
 <td width="56"><img src="assets/icons/ddak.png" width="44" height="44" alt="딱,가계부 아이콘"></td>
-<td><strong>딱,가계부</strong><br><sub>카드·계좌 연동 없이 수입·지출만 빠르게 적고, 초대 코드로 둘이 함께 쓰는 가계부</sub></td>
+<td><strong>딱,가계부</strong><br>카드·계좌 연동 없이 수입·지출만 빠르게 적고, 초대 코드로 둘이 함께 쓰는 가계부</td>
 <td><a href="https://play.google.com/store/apps/details?id=com.simplemoneylog"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play 에서 딱,가계부 보기"></a></td>
 </tr>
 <tr>
 <td width="56"><img src="assets/icons/tidepick.png" width="44" height="44" alt="물때맛집 아이콘"></td>
-<td><strong>물때맛집</strong><br><sub>조과를 그 시각의 물때·날씨와 함께 남기는 바다낚시 기록 앱</sub></td>
+<td><strong>물때맛집</strong><br>조과를 그 시각의 물때·날씨와 함께 남기는 바다낚시 기록 앱</td>
 <td><img src="https://img.shields.io/badge/출시_준비_중-6E7781?style=flat-square" alt="출시 준비 중"></td>
 </tr>
 <tr>
 <td width="56"><img src="assets/icons/gameting.png" width="44" height="44" alt="게임 도구 아이콘"></td>
-<td><strong>게임 도구</strong><br><sub>모바일 게임 뽑기 확률 계산기와 공식 쿠폰 모음 웹</sub></td>
+<td><strong>게임 도구</strong><br>모바일 게임 뽑기 확률 계산기와 공식 쿠폰 모음 웹</td>
 <td><a href="https://gameting.netlify.app"><img src="https://img.shields.io/badge/Web-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="게임 도구 사이트"></a> <a href="https://github.com/bangmim/game-tools"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="게임 도구 저장소"></a></td>
 </tr>
 </table>
