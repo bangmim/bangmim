@@ -11,7 +11,7 @@
 
 <br>
 
-## 📱 직접 만들어 운영하는 앱
+## 📱 직접 만든 앱·서비스
 <table>
 <tr>
 <td width="56"><img src="assets/icons/pillting.png" width="44" height="44" alt="살뜰 아이콘"></td>
